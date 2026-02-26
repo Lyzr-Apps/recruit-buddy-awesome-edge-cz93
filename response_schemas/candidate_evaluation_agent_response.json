@@ -1,0 +1,54 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "69a0c80ca7e3fd809475a66f",
+  "description": "Generates tailored screening assessment questions based on the role, evaluates candidate responses, and produces suitability scores with reasoning",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "mode": "string",
+    "candidate_name": "string",
+    "questions": [
+      {
+        "id": "number",
+        "question": "string",
+        "category": "string",
+        "difficulty": "string",
+        "evaluates": "string"
+      }
+    ],
+    "evaluations": [
+      {
+        "question_id": "number",
+        "score": "number",
+        "feedback": "string"
+      }
+    ],
+    "overall_suitability_score": "number",
+    "recommendation": "string",
+    "recommendation_reasoning": "string"
+  },
+  "example_response": {
+    "mode": "sample string",
+    "candidate_name": "sample string",
+    "questions": [
+      {
+        "id": 0,
+        "question": "sample string",
+        "category": "sample string",
+        "difficulty": "sample string",
+        "evaluates": "sample string"
+      }
+    ],
+    "evaluations": [
+      {
+        "question_id": 0,
+        "score": 0,
+        "feedback": "sample string"
+      }
+    ],
+    "overall_suitability_score": 0,
+    "recommendation": "sample string",
+    "recommendation_reasoning": "sample string"
+  }
+}

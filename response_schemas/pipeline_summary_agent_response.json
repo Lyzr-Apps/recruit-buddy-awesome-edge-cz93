@@ -1,0 +1,54 @@
+{
+  "agent_name": "Pipeline Summary Agent",
+  "agent_id": "69a0c80d3f9dfbc50f777808",
+  "description": "Generates an executive summary of the current hiring pipeline status, bottlenecks, and key metrics across all open requisitions on demand",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "total_open_roles": "number",
+    "total_active_candidates": "number",
+    "avg_time_to_hire_days": "number",
+    "stage_metrics": [
+      {
+        "stage": "string",
+        "candidate_count": "number",
+        "avg_days_in_stage": "number",
+        "conversion_rate": "number"
+      }
+    ],
+    "bottlenecks": [
+      "string"
+    ],
+    "urgent_items": [
+      "string"
+    ],
+    "recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "total_open_roles": 0,
+    "total_active_candidates": 0,
+    "avg_time_to_hire_days": 0,
+    "stage_metrics": [
+      {
+        "stage": "sample string",
+        "candidate_count": 0,
+        "avg_days_in_stage": 0,
+        "conversion_rate": 0
+      }
+    ],
+    "bottlenecks": [
+      "sample string"
+    ],
+    "urgent_items": [
+      "sample string"
+    ],
+    "recommendations": [
+      "sample string"
+    ]
+  }
+}

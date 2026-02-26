@@ -1,0 +1,58 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "69a0c80d6c9f74eb66e85701",
+  "description": "Generates salary offer recommendations within defined budget ranges, benchmarks against market data, and suggests negotiation strategies aligned with candidate expectations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "role_title": "string",
+    "recommended_base": "number",
+    "recommended_bonus": "string",
+    "recommended_equity": "string",
+    "total_compensation": "string",
+    "market_benchmarks": {
+      "p25": "number",
+      "p50": "number",
+      "p75": "number",
+      "p90": "number"
+    },
+    "budget_range": {
+      "min": "number",
+      "max": "number"
+    },
+    "negotiation_strategy": {
+      "target_offer": "number",
+      "walk_away_point": "number",
+      "counter_offer_tactics": [
+        "string"
+      ]
+    },
+    "justification": "string"
+  },
+  "example_response": {
+    "role_title": "sample string",
+    "recommended_base": 0,
+    "recommended_bonus": "sample string",
+    "recommended_equity": "sample string",
+    "total_compensation": "sample string",
+    "market_benchmarks": {
+      "p25": 0,
+      "p50": 0,
+      "p75": 0,
+      "p90": 0
+    },
+    "budget_range": {
+      "min": 0,
+      "max": 0
+    },
+    "negotiation_strategy": {
+      "target_offer": 0,
+      "walk_away_point": 0,
+      "counter_offer_tactics": [
+        "sample string"
+      ]
+    },
+    "justification": "sample string"
+  }
+}

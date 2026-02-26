@@ -1,0 +1,52 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "69a0c80d9ea4e06546b88df5",
+  "description": "Analyzes interview transcripts/notes to compile structured, unbiased evaluation reports with scores across competency dimensions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "competency_scores": {
+      "technical_skills": "number",
+      "problem_solving": "number",
+      "communication": "number",
+      "leadership": "number",
+      "cultural_fit": "number"
+    },
+    "strengths": [
+      "string"
+    ],
+    "concerns": [
+      "string"
+    ],
+    "overall_score": "number",
+    "recommendation": "string",
+    "recommendation_reasoning": "string",
+    "follow_up_questions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "competency_scores": {
+      "technical_skills": 0,
+      "problem_solving": 0,
+      "communication": 0,
+      "leadership": 0,
+      "cultural_fit": 0
+    },
+    "strengths": [
+      "sample string"
+    ],
+    "concerns": [
+      "sample string"
+    ],
+    "overall_score": 0,
+    "recommendation": "sample string",
+    "recommendation_reasoning": "sample string",
+    "follow_up_questions": [
+      "sample string"
+    ]
+  }
+}
